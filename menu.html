@@ -1,0 +1,111 @@
+ <!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>منوی رستوران صوفیان</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, sans-serif;
+    direction: rtl;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* ویدئو پس‌زمینه */
+ #bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+}
+
+/* کارت‌ها و بخش‌ها */
+.menu-section {
+    background: rgba(0,0,0,0.6);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 800px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+
+.menu-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+h1 { font-size: 28px; margin-bottom: 20px; }
+h2 { font-size: 22px; margin-top: 20px; }
+</style>
+</head>
+<body>
+
+<!-- ویدئو پس‌زمینه -->
+<video autoplay muted loop id="bg-video">
+    <source src="images/background.mp4" type="video/mp4">
+</video>
+
+<h1>رستوران صوفیان</h1>
+
+<div class="menu-section">
+    <h2>غذا</h2>
+    <div class="menu-item"><img src="images/ghormeh.jpg"><span>قورمه سبزی</span><span>۱۰۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/cholo-qeime.jpg"><span>چلو قیمه</span><span>۱۰۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/cholo-qeime-bademjan.jpg"><span>چلو قیمه بادمجان</span><span>۱۰۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/cholo-bademjan.jpg"><span>چلو بادمجان</span><span>۱۰۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/cholo-morgh.jpg"><span>چلو مرغ</span><span>۱۵۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/joojeh-kabab.jpg"><span>جوجه کباب</span><span>۱۰۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/mahi-kabab.jpg"><span>ماهی کباب</span><span>۲۶۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/khoresh-tak.jpg"><span>خورشت تک</span><span>۷۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/cholo-sade.jpg"><span>چلو ساده</span><span>۷۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/french-dish.jpg"><span>خوراک فرانسوی</span><span>۱۲۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/bbq-dish.jpg"><span>خوراک باربیکیو</span><span>۱۲۵,۰۰۰ تومان</span></div>
+</div>
+
+<div class="menu-section">
+    <h2>نوشیدنی</h2>
+    <div class="menu-item"><span>نوشابه کوکا ۳۰۰ سی سی</span><span>۲۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>نوشابه فانتا ۳۰۰ سی سی</span><span>۲۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>نوشابه اسپرایت ۳۰۰ سی سی</span><span>۲۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>نوشابه کوکا ۱.۵ لیتری</span><span>۵۸,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>نوشابه فانتا ۱.۵ لیتری</span><span>۵۸,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>نوشابه اسپرایت ۱.۵ لیتری</span><span>۵۸,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>دلستر ۱.۵ لیتری</span><span>۵۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><span>دوغ محلی ۱.۵ لیتری</span><span>۶۰,۰۰۰ تومان</span></div>
+</div>
+
+<div class="menu-section">
+    <h2>سالاد بار</h2>
+    <div class="menu-item"><img src="images/salad-fasel.jpg"><span>سالاد فصل</span><span>۳۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/salad-shirazi.jpg"><span>سالاد شیرازی</span><span>۳۰,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/mast-o-moosir.jpg"><span>مست و موسیر</span><span>۳۸,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/zeytoon-parvardeh.jpg"><span>زیتون پرورده</span><span>۳۸,۰۰۰ تومان</span></div>
+<div class="menu-item"><img src="images/salad-olivieh.jpg"><span>سالاد الویه</span><span>۷۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/salad-makaroni.jpg"><span>سالاد ماکارانی</span><span>۷۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/kashk-bademjan.jpg"><span>کشک و بادمجان</span><span>۷۵,۰۰۰ تومان</span></div>
+    <div class="menu-item"><img src="images/khoresh-mast.jpg"><span>خورشت ماست</span><span>۴۵,۰۰۰ تومان</span></div>
+</div>
+
+</body>
+</html>
+
